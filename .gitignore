@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter/Streamlit
+.ipynb_checkpoints/
+.streamlit/cache/
+.streamlit/logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build/Reports
+reports/
+*.xlsx
+*.pdf
+
+# Node/JS (just in case)
+node_modules/ 
